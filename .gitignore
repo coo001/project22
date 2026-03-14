@@ -1,0 +1,12 @@
+# Build output
+x64/
+*.o
+*.user
+
+# Visual Studio
+.vs/
+*.suo
+*.ncb
+*.sdf
+*.opensdf
+ipch/
